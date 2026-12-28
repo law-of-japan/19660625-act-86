@@ -28,5 +28,12 @@
     "url": "https://www.digital.archives.go.jp/api/content/item/da12/C102172101700/iiif/112504984341.jp2/full/max/0/native.jpg",
     "sha256": "22e4bab3a9e1edcfabd40e7da258ee642d5931f00f8a153a703997e09bffa931",
     "viewed": true
+  },
+  {
+    "file": "261228_1404_001.pdf",
+    "url": null,
+    "sha256": "393f2fdb3867de2a4d2d841507a81644c5b9dd9649285f523b89477cb588b74e",
+    "retrieved": "2026-12-28",
+    "note": "官報情報検索サービスの印刷（枚方市立中央図書館）を利用者がスキャンしたPDF（4頁）を、受け取ったまま共通アーカイブ（loj-artifacts）に置いたもの。1頁目は昭和41年6月25日号外第78号1頁、2頁目は昭和48年4月12日第13888号2頁"
   }
 ]
