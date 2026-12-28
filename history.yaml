@@ -2,6 +2,11 @@ schemaVersion: loj-history/v1alpha1
 record:
   id: 19660625-act-86
 sources:
+- id: src-kanpo-19660625
+  kind: promulgation
+  title: 官報 号外第78号 昭和41年6月25日 1頁（官報情報検索サービスの印刷のスキャン。枚方市立中央図書館で2026年12月28日に印刷）
+  glyphPreservation: preserved
+  fixed: sha256:393f2fdb3867de2a4d2d841507a81644c5b9dd9649285f523b89477cb588b74e application/pdf 1頁目
 - id: src-goshomei-s41-86
   kind: promulgation
   title: 国民の祝日に関する法律の一部を改正する法律・御署名原本・昭和四十一年・第四巻・法律第八十六号
@@ -28,18 +33,19 @@ revisions:
       raw: 昭和四十一年六月二十五日
       precision: day
       evidence:
+      - source: src-kanpo-19660625
+        locator: 1頁 公布文の日付、欄外の発行日
       - source: src-goshomei-s41-86
         locator: 1画像 公布文
       verification:
-        state: unverified
-        reason: 官報の発行日と未照合（REB-05）
+        state: confirmed
     calc:
       op: sameDay
     value: '1966-06-25'
     raw: この法律は、公布の日から施行する。
     evidence:
-    - source: src-goshomei-s41-86
-      locator: 3画像 附則第一項
+    - source: src-kanpo-19660625
+      locator: 1頁 附則第一項
     verification:
       state: confirmed
   applicability:
@@ -47,13 +53,15 @@ revisions:
   text:
     status: complete
     sources:
+    - source: src-kanpo-19660625
+      locator: 1頁 法律第八十六号（題名から附則まで）
     - source: src-goshomei-s41-86
       locator: 2画像 本則、3画像 附則第一〜三項、4画像 附則第四〜六項
     glyphCheck: unverified
     glyphNotes: versions/9ezns809/glyphs.yaml
     correctionsSurveyed:
       state: unsurveyed
-      reason: 官報未取得。官報正誤の網羅調査未実施。
+      reason: 本法の正誤は、官報情報検索サービスで「国民の祝日」と「正誤」を検索して見つからなかった（2026年12月28日、枚方市立中央図書館。利用者の報告）。検索の画面・記録を資料として保存していないので、surveyedとしない。
   status: active
 coverage:
   state: unconfirmed

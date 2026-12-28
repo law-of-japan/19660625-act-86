@@ -5,12 +5,18 @@ legacy:
   repository: https://github.com/law-of-japan/19660625-act-86
   frozenAt: 4406c26b9c45e3e365890657a5863911d4bb1e01
 sourceChecks:
+- source: src-kanpo-19660625
+  glyphPreservation: preserved
+  evidence:
+  - source: src-kanpo-19660625
+    locator: 1頁
+  note: 2026-12-28に枚方市立中央図書館で官報情報検索サービスから印刷した頁を、利用者がスキャンした画像を閲覧。本法の公布文・題名・本則・附則の全文を照合し、版の本文と字句が一致した。網点の印刷のため、細部の字体と項番号の幅は確定できない。同サービスで正誤を検索し、見つからなかった（利用者の報告）。
 - source: src-goshomei-s41-86
   glyphPreservation: preserved
   evidence:
   - source: src-goshomei-s41-86
     locator: 1〜5画像
-  note: 全5画像を閲覧。5画像左は次の法律の公布文で対象外。3・4画像には重複があり、4画像右で附則第四・五項を補う。官報未取得のため御署名原本を使用（REB-05）。字体全照合未了。
+  note: 全5画像を閲覧。5画像左は次の法律の公布文で対象外。3・4画像には重複があり、4画像右で附則第四・五項を補う。2026-12-28に官報（src-kanpo-19660625）を入手して照合し、本文の根拠を官報に改めた。字体全照合未了。
 mappings:
 - commit: 26ccb4cdc7753096b711b48f00a689e747a8dbe2
   revisions:
